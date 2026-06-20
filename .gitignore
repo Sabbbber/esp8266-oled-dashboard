@@ -1,0 +1,19 @@
+# Local firmware configuration
+config.h
+
+# Runtime logs
+*.log
+
+# Local agent/editor state
+.superpowers/
+.theia/
+.agents/
+.vscode/
+.idea/
+
+# Arduino build outputs
+build/
+*.bin
+*.elf
+*.map
+
